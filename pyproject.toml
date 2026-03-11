@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monocle-radio"
+version = "0.2.0"
+description = "Terminal radio player for Monocle 24"
+requires-python = ">=3.10"
+dependencies = [
+    "textual>=1.0",
+    "python-mpv",
+    "rich-pixels",
+    "httpx",
+    "beautifulsoup4",
+    "Pillow",
+]
+
+[project.scripts]
+monocle-radio = "monocle_radio.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["monocle_radio*"]
